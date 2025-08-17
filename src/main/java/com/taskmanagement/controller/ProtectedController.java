@@ -1,4 +1,4 @@
-package main.java.com.taskmanagement.controller;
+package com.taskmanagement.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.Authentication;

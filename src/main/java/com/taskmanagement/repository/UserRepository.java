@@ -1,4 +1,4 @@
-package main.java.com.taskmanagement.repository;
+package com.taskmanagement.repository;
 
 import com.taskmanagement.domain.user.User;
 import org.springframework.data.jpa.repository.JpaRepository;

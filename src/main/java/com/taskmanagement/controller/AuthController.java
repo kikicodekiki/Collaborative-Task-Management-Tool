@@ -1,4 +1,4 @@
-package main.java.com.taskmanagement.controller;
+package com.taskmanagement.controller;
 
 import com.taskmanagement.domain.user.User;
 import com.taskmanagement.service.UserService;

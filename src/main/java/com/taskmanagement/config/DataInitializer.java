@@ -1,4 +1,4 @@
-package main.java.com.taskmanagement.config;
+package com.taskmanagement.config;
 
 import com.taskmanagement.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
